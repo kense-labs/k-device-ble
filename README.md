@@ -1,6 +1,6 @@
 # k-device-ble
 
-K1124 · 低功耗蓝牙 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1124 · 低功耗蓝牙 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 低功耗蓝牙（BLE）GATT 服务发现器，校验链路连接态、ATT MTU 下限（>=23）及有效 16-bit UUID 服务列表。
 
@@ -11,7 +11,7 @@ K1124 · 低功耗蓝牙 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import device_ble;`：
 
 ```sh
-k add kense-labs/k-device-ble --version "^0.1.0"
+k add kense-labs/k-device-ble --version "^0.1.1"
 k lock
 k audit
 ```
