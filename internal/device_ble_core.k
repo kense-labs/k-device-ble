@@ -1,4 +1,4 @@
-namespace core;
+namespace device_ble_core;
 
 import std;
 
