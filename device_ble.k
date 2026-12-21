@@ -14,13 +14,13 @@ struct GattDiscovery {
     service_count: i64  = 0,
 }
 
-fn ble_diagnostic(rc: i64) -> const u8[:] {
+inline fn ble_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "BLE link disconnected or ATT MTU below 23 bytes"; }
     return "no valid 16-bit GATT service UUIDs discovered";
 }
 
-fn discover_services(conn: const BleLink&, uuids: const i64[:]) -> GattDiscovery {
+inline fn discover_services(conn: const BleLink&, uuids: const i64[:]) -> GattDiscovery {
     if !conn.connected || conn.mtu < 23 {
         return GattDiscovery { ok: false, rc: 1, service_count: 0 };
     }
